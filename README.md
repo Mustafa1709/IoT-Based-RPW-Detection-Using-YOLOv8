@@ -1,6 +1,3 @@
-# IoT-Based-RPW-Detection-Using-YOLOv8
-Real-time RPW object detection using YOLOv8 and Arduino Uno for smart agricultural monitoring Using VR.
-
 # Multipurpose IoT-Based Object Detection System Using YOLOv8
 
 ## Project Overview
@@ -34,7 +31,7 @@ The robot can be remotely controlled using a **VR interface** or through **IP-ba
 ## Dataset
 The YOLOv8 model was trained using a custom **Red Palm Weevil (RPW)** dataset.
 
-**Dataset Link:** *(Add your dataset link here.)*
+**Dataset:** [Red Palm Weevil Dataset (Roboflow)](https://universe.roboflow.com/enis-w5nbu/red-palm-weevil-yfykp/dataset/3)
 
 ---
 
